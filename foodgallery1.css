@@ -1,0 +1,212 @@
+* {
+	margin: 0;
+	padding: 0;
+	font-family: 'Coco Gothic', sans-serif;
+	border-sizing:border-box;
+}
+}
+
+body {
+	height: 100vh;
+	background-color: #F1EBE5;
+	box-sizing: border-box;
+}
+
+li {
+	list-style: none;
+}
+
+a {
+	text-decoration: none;
+	color: white;
+	font-size: 13px;
+	text-transform: uppercase;
+	font-weight: 600;
+	transition: 0.5s;
+}
+a:hover {
+	font-size: 16px;
+	font-weight: bolder;
+}
+header {
+	color: white;
+	background-color: #231F20;
+	position: relative;
+	padding: 0 2em;
+}
+.navbar {
+	background-color:black;
+	width: 100%;
+	height: 60px;
+	max-width: 1200px;
+	margin: 0 auto;
+	display: flex;
+	align-items: center;
+	
+}
+.navbar img {
+	height: 50px;
+	width: auto;
+	float:left;
+	margin-left: -150px;
+}
+.navbar h1 {
+	font-size: 1.2em;
+	font-weight: bold;
+	text-transform: uppercase;
+	text-align: left;
+	margin-left: 10px;
+}
+.navbar .link {
+	display: flex;
+	gap: 1.5em;
+	align-items: left;
+	justify-content: space-between;
+	margin-left: 50px;
+	
+}
+.navbar ul li a {
+	padding: 0 5px;
+}
+
+body{
+  margin:0;
+  padding:0;
+}
+
+.container {
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 20px;
+  display:flex;
+  
+}
+
+.hehe a {
+	margin: 50px;
+	padding: 10px 30px;
+	font-size: 1.3em;
+	color: white;
+	background-color: #000000;
+	border-radius: 10px;
+	text-align: justify;
+	transition: 0.5s;
+}
+
+.hehe{
+	margin-top: 30px;
+}
+
+.border-home {
+	text-align: center;
+	margin-left: auto;
+	margin-right: auto;
+	width: 90%;
+	border: 5px solid #231F20;
+}
+
+.title h1 {
+	text-align: center;
+	margin: 60px;
+	font-size: 4em;
+}
+
+.image {
+  width:300px;
+  height:300px;
+  background:white;
+  background-size:cover;
+  background-position:center;
+  transition:0.5s;
+}
+.image1 {
+  background-image:url('IMAGES/foodgallery1.jpg');
+}
+.image2 {
+  background-image:url('IMAGES/foodgallery3.jpg');
+}
+.image3 {
+  background-image:url('IMAGES/foodgallery5.jpg');
+}
+.image4 {
+  background-image:url('IMAGES/foodgallery7.jpg');
+}
+.image5 {
+  background-image:url('IMAGES/foodgallery9.jpg');
+}
+.image6 {
+  background-image:url('IMAGES/foodgallery11.jpg');
+}
+.image7 {
+  background-image:url('IMAGES/foodgallery2.jpg');
+}
+.image8 {
+  background-image:url('IMAGES/foodgallery4.jpg');
+}
+
+.image9 {
+  background-image:url('IMAGES/foodgallery6.jpg');
+}
+
+.image10 {
+  background-image:url('IMAGES/foodgallery8.jpg');
+}
+
+.image11 {
+  background-image:url('IMAGES/foodgallery10.jpg');
+}
+
+.image12 {
+  background-image:url('IMAGES/foodgallery12.jpg');
+}
+
+
+.image:hover {
+  transition:0.3s;
+  width:600px;
+}
+.cont-reverse {
+  flex-direction:row-reverse;
+}
+
+@media (max-width:1200px) {
+	.navbar{
+		width: 950px;
+		margin-left: 15%;
+		font-size:1em;
+	}
+	
+	.border-home{
+		width:1060px;
+		margin:30px;
+		height: 900px;
+		
+	}
+	
+	.container{
+		margin:10px;
+		width:95%;
+	}
+	
+}
+
+@media (max-width: 500px) {
+  .navbar{
+		width: 100%;
+		margin-left:25%;
+  }
+	
+  .image {
+    width:100%;
+  }
+  .image:hover {
+    width:100%;
+  }
+  .image:active {
+    background-size:150%;
+  }
+  
+  
+}
